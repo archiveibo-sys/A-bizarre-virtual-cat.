@@ -1,4 +1,4 @@
-
+I know it's awful. But I was teleported to 1998 in 5 minutes. Tamagooooo :D :D 
 This silly thing was created very quickly in just 5 minutes using Kimi 2.6. But it was so much fun :D I really liked Kimi 2.6. It's so much better than Gemini for coding.
 SFML kütüphanesi gerekli .
 
